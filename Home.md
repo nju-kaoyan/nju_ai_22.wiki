@@ -1,5 +1,3 @@
-Welcome to the nju_ai_22 wiki!
-
 23 ai考研大群 321376107
 
 # 前几年的wiki 
