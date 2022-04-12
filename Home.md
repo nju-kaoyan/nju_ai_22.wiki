@@ -24,6 +24,8 @@
 
 [跨考经验贴by一笑吗](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E8%B7%A8%E8%80%83%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E4%B8%80%E7%AC%91%E5%90%97.md)
 
+[一战跨考上岸帖by⌯'ㅅ'⌯](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E4%B8%80%E6%88%98%E8%B7%A8%E8%80%83%E4%B8%8A%E5%B2%B8%E5%B8%96by%E2%8C%AF'%E3%85%85'%E2%8C%AF.md)
+
 # 维护
 
 有什么问题还请在通过issue或联系myx（qq：793510486）进行反馈，感谢大家的支持，帮助我们更好地为后人提供力所能及的帮助。谢谢！
