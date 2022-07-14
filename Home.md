@@ -10,6 +10,12 @@
 
 可对照参考往年wiki，部分信息如专业课真题回忆可能有用
 
+# 成绩统计
+
+[录取成绩统计表](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E5%BD%95%E5%8F%96%E6%88%90%E7%BB%A9%E5%88%86%E6%9E%90.xlsx)
+
+[上岸统计图](https://github.com/nju-kaoyan/nju_ai_22/blob/master/src/%E4%B8%8A%E5%B2%B8%E7%BB%9F%E8%AE%A1%E5%9B%BE.png)
+
 # 资料相关
 
 [初复试相关资料](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E5%A4%8D%E8%AF%95%E8%B5%84%E6%96%99%E6%96%B9%E9%9D%A2%E5%8F%AF%E4%BB%A5%E5%8F%82%E8%80%83%E7%9A%84%E5%86%85%E5%AE%B9)
