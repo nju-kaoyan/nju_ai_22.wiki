@@ -36,6 +36,8 @@
 
 [我的考研经验和教训漫谈by古月良驹](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E6%88%91%E7%9A%84%E8%80%83%E7%A0%94%E7%BB%8F%E9%AA%8C%E5%92%8C%E6%95%99%E8%AE%AD%E6%BC%AB%E8%B0%88by%E5%8F%A4%E6%9C%88%E8%89%AF%E9%A9%B9.md)
 
+[南大苏州校区ai第一年经验贴byw](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E5%8D%97%E5%A4%A7%E8%8B%8F%E5%B7%9E%E6%A0%A1%E5%8C%BAai%E7%AC%AC%E4%B8%80%E5%B9%B4%E7%BB%8F%E9%AA%8C%E8%B4%B4byw.md)
+
 # 维护
 
 有什么问题还请在通过issue或联系myx（qq：793510486）进行反馈，感谢大家的支持，帮助我们更好地为后人提供力所能及的帮助。谢谢！
