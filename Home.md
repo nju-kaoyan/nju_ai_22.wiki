@@ -34,6 +34,8 @@
 
 [经验教训贴by菜菜子](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E7%BB%8F%E9%AA%8C%E6%95%99%E8%AE%AD%E8%B4%B4by%E8%8F%9C%E8%8F%9C%E5%AD%90.md)
 
+[我的考研经验和教训漫谈by古月良驹](https://github.com/nju-kaoyan/nju_ai_22/blob/master/%E6%88%91%E7%9A%84%E8%80%83%E7%A0%94%E7%BB%8F%E9%AA%8C%E5%92%8C%E6%95%99%E8%AE%AD%E6%BC%AB%E8%B0%88by%E5%8F%A4%E6%9C%88%E8%89%AF%E9%A9%B9.md)
+
 # 维护
 
 有什么问题还请在通过issue或联系myx（qq：793510486）进行反馈，感谢大家的支持，帮助我们更好地为后人提供力所能及的帮助。谢谢！
