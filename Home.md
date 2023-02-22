@@ -22,6 +22,8 @@
 
 [22初试855真题回忆版 by 22ai考研群小伙伴](https://github.com/nju-kaoyan/nju_ai_22/blob/master/src/2022%E7%BA%A7%E8%80%83%E7%A0%94855%E5%9B%9E%E5%BF%86.pdf)十分感谢考研群中的小伙伴一起编辑了此份真题回忆版，感谢你们的无私奉献！
 
+[23初试855真题回忆版 by 23ai考研群友](https://github.com/nju-kaoyan/nju_ai_22/blob/master/src/2023%E8%80%83%E7%A0%94855%E7%9C%9F%E9%A2%98%E5%9B%9E%E5%BF%86.docx)
+
 顺带指路[21真题回忆](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/2021%20855%E7%9C%9F%E9%A2%98%E5%9B%9E%E5%BF%86.pdf)
 
 # 考研经验贴
